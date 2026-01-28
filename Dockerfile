@@ -1,5 +1,5 @@
 # Use Apify's Playwright image with Chromium for anti-bot bypass
-FROM apify/actor-node-playwright-chrome:18
+FROM apify/actor-node-playwright-chrome:20
 
 # Copy dependency files first for better layer caching
 COPY package*.json ./
